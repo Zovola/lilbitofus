@@ -1,0 +1,285 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  }
+  
+  body{
+  font-family:'Poppins',sans-serif;
+  background:linear-gradient(120deg,#0b0f1a,#1a1f35);
+  color:white;
+  overflow-x:hidden;
+  }
+  
+  nav{
+  display:flex;
+  justify-content:center;
+  gap:30px;
+  padding:20px;
+  background:rgba(255,255,255,0.03);
+  backdrop-filter:blur(10px);
+  }
+  
+  nav a{
+  color:white;
+  text-decoration:none;
+  font-weight:400;
+  letter-spacing:1px;
+  transition:.3s;
+  }
+  
+  nav a:hover{
+  color:#ff7eb3;
+  }
+  
+  .hero{
+  min-height:90vh;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  }
+  
+  h1{
+  font-family:'Playfair Display',serif;
+  font-size:2.6rem;
+  background:linear-gradient(90deg,#ff7eb3,#cfa8ff,#f6d365);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  margin-top:20px;
+  }
+  
+  h2{
+  margin-top:10px;
+  font-weight:300;
+  letter-spacing:2px;
+  opacity:.8;
+  }
+  
+  .tag{
+  margin-top:15px;
+  font-size:1rem;
+  opacity:.7;
+  }
+  
+  .couple{
+  display:flex;
+  align-items:center;
+  gap:30px;
+  animation:float 6s infinite ease-in-out;
+  }
+  
+  @keyframes float{
+  0%,100%{transform:translateY(0);}
+  50%{transform:translateY(-15px);}
+  }
+  
+  .boy,.girl{
+  width:90px;
+  height:180px;
+  border-radius:50px;
+  background:linear-gradient(135deg,#ff7eb3,#cfa8ff);
+  position:relative;
+  opacity:.85;
+  }
+  
+  .boy::after,.girl::after{
+  content:'';
+  width:40px;
+  height:40px;
+  border-radius:50%;
+  background:inherit;
+  position:absolute;
+  top:-45px;
+  left:25px;
+  }
+  
+  .heart{
+  font-size:2.5rem;
+  animation:beat 1.3s infinite;
+  background:linear-gradient(135deg,#ff7eb3,#f6d365);
+  -webkit-background-clip:text;
+  -webkit-text-fill-color:transparent;
+  }
+  
+  @keyframes beat{
+  0%,100%{transform:scale(1);}
+  50%{transform:scale(1.3);}
+  }
+  .stars{
+    position:fixed;
+    top:0;
+    left:0;
+    width:100%;
+    height:100%;
+    pointer-events:none;
+    background:
+    radial-gradient(1px 1px at 20% 30%, white, transparent),
+    radial-gradient(1px 1px at 80% 60%, white, transparent),
+    radial-gradient(1px 1px at 40% 70%, white, transparent),
+    radial-gradient(2px 2px at 60% 20%, white, transparent),
+    radial-gradient(1px 1px at 90% 10%, white, transparent);
+    background-size:300px 300px;
+    animation:starsMove 60s linear infinite;
+    opacity:.5;
+    z-index:-1;
+    }
+    
+    @keyframes starsMove{
+    from{transform:translateY(0);}
+    to{transform:translateY(-300px);}
+    }
+    body::after{
+      content:"";
+      position:fixed;
+      top:0;
+      left:0;
+      width:100%;
+      height:100%;
+      background:
+      radial-gradient(circle at 30% 40%, rgba(255,126,179,.18), transparent 40%),
+      radial-gradient(circle at 70% 60%, rgba(207,168,255,.18), transparent 40%);
+      pointer-events:none;
+      z-index:-1;
+      }`
+      .shooting-star{
+        position:fixed;
+        top:-20%;
+        left:120%;
+        width:180px;
+        height:2px;
+        background:linear-gradient(90deg,white,transparent);
+        animation:shoot 6s linear infinite;
+        opacity:.8;
+        }
+        
+        @keyframes shoot{
+        0%{transform:translate(0,0);}
+        100%{transform:translate(-140vw,140vh);}
+        }
+        .silhouette-wrap{
+          display:flex;
+          align-items:flex-end;
+          justify-content:center;
+          gap:55px;
+          margin:40px 0;
+          animation:float 6s ease-in-out infinite;
+          }
+          
+          .human{
+          display:flex;
+          flex-direction:column;
+          align-items:center;
+          animation:breathe 5s ease-in-out infinite;
+          }
+          
+          .boy{height:340px;}
+          .girl{height:270px;}
+          
+          .head{
+          width:60px;
+          height:60px;
+          border-radius:50%;
+          background:linear-gradient(135deg,#ffb7d5,#cfa8ff);
+          }
+          
+          .boy .head{
+          width:65px;
+          height:65px;
+          }
+          
+          .neck{
+          width:16px;
+          height:12px;
+          background:#f6d365;
+          border-radius:8px;
+          margin-top:-6px;
+          }
+          
+          .body{
+          width:95px;
+          height:155px;
+          border-radius:60px 60px 40px 40px;
+          background:linear-gradient(180deg,#cfa8ff,#ff7eb3);
+          }
+          
+          .boy .body{
+          width:110px;
+          height:190px;
+          }
+          
+          .legs{
+          width:55px;
+          height:85px;
+          border-radius:40px;
+          background:#0b0f1a;
+          }
+          
+          .heart-mid{
+          font-size:3rem;
+          margin-bottom:130px;
+          animation:beat 1.3s infinite;
+          background:linear-gradient(45deg,#ff7eb3,#f6d365);
+          -webkit-background-clip:text;
+          -webkit-text-fill-color:transparent;
+          }
+          
+          @keyframes breathe{
+          0%,100%{transform:translateY(0);}
+          50%{transform:translateY(-6px);}
+          }
+          .heartbeat-wave{
+            display:flex;
+            gap:8px;
+            margin-top:20px;
+            }
+            
+            .heartbeat-wave span{
+            width:6px;
+            height:25px;
+            background:linear-gradient(180deg,#ff7eb3,#f6d365);
+            border-radius:10px;
+            animation:pulse 1.2s infinite;
+            }
+            
+            .heartbeat-wave span:nth-child(2){animation-delay:.1s}
+            .heartbeat-wave span:nth-child(3){animation-delay:.2s}
+            .heartbeat-wave span:nth-child(4){animation-delay:.3s}
+            .heartbeat-wave span:nth-child(5){animation-delay:.4s}
+            
+            @keyframes pulse{
+            0%{height:10px}
+            50%{height:35px}
+            100%{height:10px}
+            }
+            .choice{
+              display:flex;
+              gap:30px;
+              margin-top:25px;
+              }
+              
+              .choice button{
+              padding:14px 45px;
+              border:none;
+              border-radius:30px;
+              font-size:1.1rem;
+              cursor:pointer;
+              transition:0.4s;
+              font-weight:500;
+              letter-spacing:1px;
+              }
+              
+              .zia{
+              background:linear-gradient(135deg,#ff7eb3,#f6d365);
+              box-shadow:0 0 20px rgba(255,126,179,.6);
+              }
+              
+              .jerry{
+              background:linear-gradient(135deg,#cfa8ff,#7f7fff);
+              box-shadow:0 0 20px rgba(207,168,255,.6);
+              }
+              
+              .choice button:hover{
+              transform:scale(1.08);
+              }
